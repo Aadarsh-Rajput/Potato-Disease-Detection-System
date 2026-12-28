@@ -5,9 +5,11 @@ import numpy as np
 from io import BytesIO
 from PIL import Image
 import tensorflow as tf
+from pathlib import Path
 
 app = FastAPI()
-MODEL = tf.keras.models.load_model("C:/Users/amosg/3D Objects/Code/New_Model.h5")
+MODEL_PATH = Path(__file__).resolve().parent / "New_Model.h5"
+MODEL = tf.keras.models.load_model(str(MODEL_PATH))
 CLASS_NAMES = ['Early Blight', "Late Blight", "Healthy"]
 
 # Define medication information
