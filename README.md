@@ -46,7 +46,6 @@ python FastApi2.py
 
 Then open the local address shown in the terminal and upload a potato leaf image.
 
-> Note: in `FastApi2.py`, set the model path to the `New_Model.h5` file in this repository if it points to a local machine path.
 
 ## 👨‍💻 Author
 
