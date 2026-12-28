@@ -1,4 +1,13 @@
-# 🥔 Potato Disease Detection System
+<div align="center">
+
+<img src="./banner.svg" width="100%" alt="Potato Disease Detection" />
+
+<br />
+
+<img src="https://img.shields.io/badge/Python-0e75b6?style=for-the-badge" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-0e75b6?style=for-the-badge" alt="FastAPI" /> <img src="https://img.shields.io/badge/TensorFlow-0e75b6?style=for-the-badge" alt="TensorFlow" /> <img src="https://img.shields.io/badge/OpenCV-0e75b6?style=for-the-badge" alt="OpenCV" />
+<img src="https://img.shields.io/badge/License-MIT-e8830c?style=for-the-badge" alt="MIT License" />
+
+</div>
 
 An AI-powered web application that detects diseases in potato plant leaves using deep learning and computer vision. It helps farmers and agricultural researchers identify plant diseases early, reducing crop loss and improving productivity.
 
