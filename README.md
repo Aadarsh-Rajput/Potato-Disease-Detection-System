@@ -1,211 +1,53 @@
 # 🥔 Potato Disease Detection System
 
-An AI-powered web application that detects diseases in potato plant leaves using Deep Learning and Computer Vision techniques. The system helps farmers and agricultural researchers identify plant diseases at an early stage, reducing crop loss and improving productivity.
+An AI-powered web application that detects diseases in potato plant leaves using deep learning and computer vision. It helps farmers and agricultural researchers identify plant diseases early, reducing crop loss and improving productivity.
 
----
+## 📌 Overview
 
-## 📌 Project Overview
+Potato crops are highly vulnerable to diseases that affect yield and quality. Manual detection needs expert knowledge and takes time. This project classifies a potato leaf image into one of three classes:
 
-Potato crops are highly vulnerable to various diseases that can significantly affect yield and quality. Manual disease detection requires expert knowledge and can be time-consuming. This project leverages Deep Learning to automatically classify potato leaf diseases from images.
+- **Healthy**
+- **Early Blight**
+- **Late Blight**
 
-The system analyzes uploaded leaf images and predicts whether the plant is:
+For diseased leaves, the app also suggests recommended medication/treatment options.
 
-* Healthy
-* Early Blight
-* Late Blight
+## ✨ Features
 
-The application provides quick and accurate disease diagnosis, enabling timely treatment and better crop management.
+- Upload a potato leaf image through a simple web page
+- Deep learning model (`New_Model.h5`, TensorFlow/Keras) predicts the disease class
+- Treatment/medication suggestions for Early Blight and Late Blight
+- FastAPI backend serving the upload page and prediction API
 
----
+## 🛠️ Technologies Used
 
-## 🎯 Objectives
+- **Backend:** Python, FastAPI, Uvicorn
+- **Machine Learning:** TensorFlow, Keras, NumPy, Pillow
+- **Frontend:** HTML, CSS, JavaScript (served by FastAPI)
 
-* Detect potato leaf diseases automatically using image processing and deep learning.
-* Reduce dependency on manual inspection.
-* Provide fast and accurate disease prediction.
-* Assist farmers in making informed agricultural decisions.
-* Create a user-friendly web interface for disease diagnosis.
-
----
-
-## 🛠 Technologies Used
-
-### Frontend
-
-* HTML5
-* CSS3
-* JavaScript
-
-### Backend
-
-* Python
-* Flask
-
-### Machine Learning / Deep Learning
-
-* TensorFlow
-* Keras
-* NumPy
-* OpenCV
-* Matplotlib
-
-### Development Tools
-
-* VS Code
-* Git
-* GitHub
-
----
-
-## 📂 Dataset
-
-The model is trained using a potato leaf disease dataset containing images from three classes:
-
-1. Potato Healthy
-2. Potato Early Blight
-3. Potato Late Blight
-
-Dataset images are preprocessed before training to improve model performance and prediction accuracy.
-
----
-
-## 🧠 Model Architecture
-
-The disease classification model is built using a Convolutional Neural Network (CNN).
-
-### Workflow
-
-1. Image Upload
-2. Image Preprocessing
-3. Feature Extraction using CNN
-4. Disease Classification
-5. Prediction Display
-
-The model learns disease-specific patterns such as:
-
-* Leaf discoloration
-* Brown spots
-* Necrotic lesions
-* Blight symptoms
-
----
-
-## 🚀 Features
-
-✅ Upload potato leaf images
-
-✅ Automatic disease detection
-
-✅ Real-time prediction results
-
-✅ User-friendly interface
-
-✅ Deep learning-based classification
-
-✅ Accurate disease diagnosis
-
----
-
-## 📸 Application Workflow
+## 📂 Project Structure
 
 ```text
-User Uploads Image
-        │
-        ▼
-Image Preprocessing
-        │
-        ▼
-CNN Model Prediction
-        │
-        ▼
-Disease Classification
-        │
-        ▼
-Display Result
+Potato-Disease-Detection-System/
+├── FastApi2.py        # FastAPI app: upload page + prediction endpoint
+├── New_Model.h5       # Trained TensorFlow/Keras model
+├── requirements.txt
+└── README.md
 ```
 
----
-
-## ⚙️ Installation
-
-### Clone Repository
+## ▶️ How to Run
 
 ```bash
-git clone https://github.com/amosgaikwad/PotatoDiseaseDetectionSystem.git
-cd PotatoDiseaseDetectionSystem
-```
-
-### Create Virtual Environment
-
-```bash
-python -m venv venv
-```
-
-### Activate Environment
-
-Windows:
-
-```bash
-venv\Scripts\activate
-```
-
-Linux/Mac:
-
-```bash
-source venv/bin/activate
-```
-
-### Install Dependencies
-
-```bash
+git clone https://github.com/Aadarsh-Rajput/Potato-Disease-Detection-System.git
+cd Potato-Disease-Detection-System
 pip install -r requirements.txt
+python FastApi2.py
 ```
 
-### Run Application
+Then open the local address shown in the terminal and upload a potato leaf image.
 
-```bash
-python app.py
-```
-
----
-
-## 📊 Results
-
-The trained model successfully classifies potato leaf diseases into:
-
-| Disease Type | Description                              |
-| ------------ | ---------------------------------------- |
-| Healthy      | No disease symptoms detected             |
-| Early Blight | Fungal disease causing brown lesions     |
-| Late Blight  | Severe disease causing rapid crop damage |
-
-The model achieves high classification accuracy on the test dataset.
-
----
-
-## 🌱 Future Enhancements
-
-* Support additional crop diseases.
-* Mobile application integration.
-* Real-time camera detection.
-* Disease treatment recommendations.
-* Cloud deployment.
-* Multi-language support for farmers.
-
----
+> Note: in `FastApi2.py`, set the model path to the `New_Model.h5` file in this repository if it points to a local machine path.
 
 ## 👨‍💻 Author
 
-** Amos Gaikwad, Shreyash Bhagat, Praj Tarapurkar, Aadarsh Rajput**
-
-B.Tech Computer Science Engineering
-
-MIT ADT University
-
----
-
-## 📜 License
-
-This project is developed for educational and research purposes.
-
-Feel free to use and modify the project with proper attribution.
+**Aadarsh Rajput** — [GitHub](https://github.com/Aadarsh-Rajput) · [LinkedIn](https://www.linkedin.com/in/aadarsh-rajput-00701a368)
